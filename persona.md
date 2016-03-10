@@ -1,0 +1,2 @@
+#personne 1 : 
+marie 20 ans etudiante en ecole d'ingenieur , enthousiaste et dynamique et surtout toujours a la pointe de la technologie , c'est une vrai geek dans le domaine . bien sur elle n a pas rater une seule actualité sur "surface book" depuis de le debut de son developpement ; dès ca sorti , elle a été l'une des premiere a l'acheter malgré son prix elevé .
