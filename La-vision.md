@@ -4,4 +4,3 @@ Ce guide pour le surface Book permettra aux potentiels utilisateur de voir comme
 ##Objectifs
 
 
-walid
