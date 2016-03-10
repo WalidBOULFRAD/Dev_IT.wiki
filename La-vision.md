@@ -22,9 +22,10 @@ Le site que nous mettons, aujourd'hui, à votre disposition vous permettra de d�
 
 
 ## Fonctionnalités
+
 * Menu des profils,
 * Aide avec système de commentaire,
 * Redirection vers site officiel et site d’achats,
 * Contactez-nous,
-* Insertion de vidéo tuto,
+* Insertion de vidéo style "Tuto",
 * Catalogue image de la Surface Book.
