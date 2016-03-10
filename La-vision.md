@@ -15,10 +15,10 @@ Le site que nous mettons, aujourd'hui, à votre disposition vous permettra de d�
 
 ## Rôles impliqués (partie prenantes)
 
-* Scrum Master : On fera tourner le Scrum Master tout au long du projet.
-* Product Owner : On fera tourner le Product Owner tout au long du projet.
-* Équipe de développement : Membre de l’équipe DevIT.
-* Coach Agile   : Prof de TD
+* Scrum Master            : On fera tourner le Scrum Master tout au long du projet,
+* Product Owner           : On fera tourner le Product Owner tout au long du projet,
+* Équipe de développement : Membre de l’équipe Dev_IT,
+* Coach Agile             : Mr Franck Silvestre (enseignant de TD).
 
 
 ## Fonctionnalités
