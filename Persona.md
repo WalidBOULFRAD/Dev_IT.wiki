@@ -9,9 +9,9 @@ Thierry 45 ans, père de deux enfants, est cadre d’une grande entreprise. De p
 
 #Personne 3 : 
 
-Ali 16 ans, jeune lycéen disposant de tous les moyens de communication de l’époque, à savoir Smartphone, Tablette, PC ... Vue que chacun de ces outils offre des fonctionnalités, le jeune homme emmène le tout avec lui à chaque voyage et / ou deplacement.
+Ali 16 ans, jeune lycéen disposant de tous les moyens de communication de l’époque, à savoir Smartphone, Tablette, PC ... Vue que chacun de ces outils offre des fonctionnalités, le jeune homme emmène le tout avec lui à chaque voyage et / ou déplacement.
 Son père pour éviter ceci a décidé de lui offrir une Microsoft "SurfaceBook", qui lui fera gagner du temps.
 
 #Personne 4 :
 
-Jennifer 70 ans , retraité et ayant beaucoup de temps libre ,c est vue offerte par ces enfant un 'surface-book' n’étant pas d'actualité niveau technologique et pourtant recevant la pointe de celle ci , ne souhaite rien d'autre que savoir utilisé cette 'machine bizarre' comme elle l'appel  pour pouvoir regardé les nouvelles ,ces films et séries préférer et parlé avec ces enfants .
+Jennifer 70 ans, retraité et ayant beaucoup de temps libre, c'est vue offerte, par ses enfants une Microsoft "Surface Book" n’étant pas d'actualité au niveau technologique et pourtant recevant la pointe de celle-ci, ne souhaite rien d'autre que savoir utiliser cette "Machine Bizarre" comme elle l'appelle pour pouvoir regarder les nouvelles, ses feuilletons et films préférés ainsi que de parler avec ses enfants.
