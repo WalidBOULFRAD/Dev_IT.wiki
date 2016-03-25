@@ -1,0 +1,14 @@
+# Artefact
+
+* Test validées (tous les test passent)
+* Code commit avec la bonne issue sur GitHub.
+* Code relue par un autre dev que celui qui l'a écrit
+* Ok sur toutes les tâches de l'item
+* Mise à jour des points d'efforts consumé (vélocité)
+
+# Item
+
+* Écriture de la user story
+* Écriture des tests de la user story
+* Découpage des tâches 
+* Définir les points d'efforts 
