@@ -1,6 +1,5 @@
 # Incrément
 
-* Test validées (tous les test passent)
 * Code commit avec la bonne issue sur GitHub.
 * Code relue par un autre dev que celui qui l'a écrit
 * Ok sur toutes les tâches de l'item
@@ -8,7 +7,7 @@
 * Qualité : Couverture 100 %, Test 100%, Checkstyle 0. 
 
 # Item
-
+* Test d'acceptation valide 
 * Écriture de la user story
 * Écriture des tests de la user story
 * Découpage des tâches 
