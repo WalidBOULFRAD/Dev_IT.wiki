@@ -8,8 +8,8 @@
 
 # Item
 * Test d'acceptation valide 
-* Écriture de la user story
-* Écriture des tests de la user story
+* Écriture de la user story en respectant le format.
+* Écriture des tests de la user story en respecctant le format.
 * Découpage des tâches 
 * Définir les points d'efforts 
 
