@@ -5,6 +5,7 @@
 * Code relue par un autre dev que celui qui l'a écrit
 * Ok sur toutes les tâches de l'item
 * Mise à jour des points d'efforts consumé (vélocité)
+* Qualité : Couverture 100 %, Test 100%, Checkstyle 0. 
 
 # Item
 
