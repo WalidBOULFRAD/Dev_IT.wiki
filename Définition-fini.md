@@ -17,7 +17,7 @@ Définir les critère mesurable  pour chaque points de la définition
 -revoir la partie item : mettre test d'acceptation danc cette partie, dire le comment 
 
 
-# Définition de pres 
+# Définition de près 
 
 * Écriture de la user story en respectant le format.
 * Écriture des tests de la user story en respectant le format.
